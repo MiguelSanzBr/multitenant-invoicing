@@ -3,7 +3,7 @@
 #   docker build -f docker/Dockerfile --target prod -t multitenant-invoicing:prod .
 FROM node:26-bookworm-slim AS node
 
-FROM php:8.5-cli-bookworm AS dev
+FROM php:8.6-cli-bookworm AS dev
 RUN apt-get update \
  && apt-get install -y --no-install-recommends git unzip libpq-dev libicu-dev libzip-dev \
  && docker-php-ext-install pdo_pgsql pcntl intl zip bcmath \
